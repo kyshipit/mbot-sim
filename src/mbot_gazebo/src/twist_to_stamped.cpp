@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// SPDX-FileCopyrightText: 2026 KY (kyshipit)
+// SPDX-FileCopyrightText: 2026 kyshipit
 
 // twist_to_stamped.cpp —— 把 teleop 的 Twist 转成 TwistStamped 转发给 diff_drive。
 //
